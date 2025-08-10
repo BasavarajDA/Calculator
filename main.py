@@ -40,3 +40,5 @@ while True:
         print("Invalid input. Please enter numbers or 'q' to exit.")
     except Exception as e:
         print(f"An error occurred: {e}")
+# End of calculator program
+# This program will continue to run until the user decides to exit by typing 'q'. 
